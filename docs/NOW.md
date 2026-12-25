@@ -16,6 +16,15 @@ All three tasks are closed in the local task list (`tally list`).
 | wme-42108b | Automatic search now accepts `Title (start - end)` listings. Found with https://www.youtube.com/watch?v=Ry34Swxoq6Y, whose 40-track listing sits in a comment. | `8aeefee` |
 | wme-c70ed4 | Dialog buttons can no longer be squeezed out of view; main action is highlighted; Ctrl+Enter proceeds; Ctrl+V with a copied image reads it. | `1830b50` |
 
+## Git state (end of session, 2026-11-18)
+
+- Everything above, plus the README and this note, is merged into `main` and pushed to GitHub (`origin/main` at `73f46e6`, a fast-forward).
+- The branch `feat/manual-tracklist-fallback` is fully merged and still exists locally and on GitHub. Safe to delete; the owner has not asked for that.
+- The checkout is on `main`. No agents or background jobs are running.
+- This "Git state" section was added after the push, so `docs/NOW.md` itself has one small uncommitted edit.
+- The task list is empty (`tally ready` shows nothing).
+- Owner shorthand: "tcb" means update the docs, push the branch, merge into `main`, push `main`.
+
 ## What is verified, and what is not
 
 - Verified by the owner on a real run: reading a track list from an image and proceeding to the cut.
