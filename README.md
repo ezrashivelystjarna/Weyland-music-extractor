@@ -17,7 +17,7 @@ A YouTube audio and video downloader with intelligent track splitting — automa
 ## Requirements
 
 ### Python libraries
-`start_gui.bat` installs these automatically:
+`start_gui.bat` installs these if any are missing:
 ```
 customtkinter
 yt-dlp
@@ -33,7 +33,7 @@ Used for audio conversion and track splitting.
 
 ## How to run
 
-Double-click `start_gui.bat` — it installs dependencies and launches the app.
+Double-click `start_gui.bat` — it installs any missing dependencies and launches the app.
 
 ## Usage
 

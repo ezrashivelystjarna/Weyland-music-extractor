@@ -1,6 +1,14 @@
 # Where things stand
 
-Last updated: 2026-11-18
+Last updated: 2026-12-26
+
+## Not done
+
+- **ATTC's Run button sometimes opens an empty Terminal window and the app never starts.** Windows Terminal showed the window but had not started `start_gui.bat` over two minutes later (seen 2026-12-26). The same script through `conhost.exe` opened the app in about a second, three out of three. Fix: have `ground/launch.ps1` in the ATTC repo use `conhost.exe` instead of `wt.exe` for Run, then reinstall it. Unblocked by: the owner's yes, since it changes Run for every project. Until then, double-click `start_gui.bat`.
+
+## Done on 2026-12-26
+
+- `start_gui.bat` calls pip only when a library is missing, and shows its output. Before, a hidden pip run came before every launch. The missing-library path has not been run.
 
 ## What this is
 
